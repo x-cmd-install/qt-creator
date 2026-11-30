@@ -14,14 +14,14 @@ x install qt-creator
 
 ## 代码洞察
 
-合计: **3,356,595** 行代码（覆盖前 5 种语言、共 **11685** 个文件）。
+合计: **3,356,747** 行代码（覆盖前 5 种语言、共 **11685** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Cpp | 1,527,289 | 113,407 | 247,179 | 4978 |
+| Cpp | 1,527,408 | 113,410 | 247,189 | 4978 |
 | TypeScript | 595,045 | 113,655 | 1,077 | 33 |
 | C | 489,140 | 112,854 | 42,069 | 345 |
-| CHeader | 296,213 | 69,167 | 87,085 | 4952 |
+| CHeader | 296,216 | 69,167 | 87,086 | 4952 |
 | Qml | 103,001 | 21,281 | 21,608 | 1377 |
 
 ## OpenSSF Scorecard 评分
@@ -41,8 +41,8 @@ x install qt-creator
 
 ## 发布
 
-- **最新版本**: `v21.0.0-rc1` (2026-10-27)
-- **最近提交**: 2026-11-28
+- **最新版本**: `v21.0.0` (2026-11-30)
+- **最近提交**: 2026-11-30
 - **Release 含资产**: 12 个
 
 ## 流行度
@@ -51,35 +51,35 @@ x install qt-creator
 
 ## 累计统计
 
-- **发布数**: 88 · **已合并 PR**: 0 · **开放 PR**: 0 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 105273
+- **发布数**: 89 · **已合并 PR**: 0 · **开放 PR**: 0 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 105277
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 423 |
-| last60d | 2026-09-30 | 2 | 0 | 0 | 0 | 0 | 942 |
-| 90d | 2026-08-31 | 3 | 0 | 0 | 0 | 0 | 1616 |
-| last180d | 2026-06-02 | 5 | 0 | 0 | 0 | 0 | 3984 |
-| 360d | 2025-12-04 | 14 | 0 | 0 | 0 | 0 | 6545 |
-| last720d | 2024-12-09 | 29 | 0 | 0 | 0 | 0 | 13411 |
+| 30d | 2026-10-31 | 1 | 0 | 0 | 0 | 0 | 426 |
+| last60d | 2026-10-01 | 3 | 0 | 0 | 0 | 0 | 945 |
+| 90d | 2026-09-01 | 4 | 0 | 0 | 0 | 0 | 1619 |
+| last180d | 2026-06-03 | 6 | 0 | 0 | 0 | 0 | 3987 |
+| 360d | 2025-12-05 | 15 | 0 | 0 | 0 | 0 | 6548 |
+| last720d | 2024-12-10 | 30 | 0 | 0 | 0 | 0 | 13393 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [changelog.md](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0-rc1/changelog.md) | 55.2 KiB | `other` |
-| [qt-creator-macos-universal-21.0.0-rc1.dmg](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0-rc1/qt-creator-macos-universal-21.0.0-rc1.dmg) | 298.5 MiB | `native/darwin/x64` |
-| [qtcreator-linux-x64-21.0.0-rc1.7z](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0-rc1/qtcreator-linux-x64-21.0.0-rc1.7z) | 164.3 MiB | `other` |
-| [qtcreator-linux-x64-21.0.0-rc1.deb](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0-rc1/qtcreator-linux-x64-21.0.0-rc1.deb) | 147.1 MiB | `other` |
-| [qtcreator-linux-x64-21.0.0-rc1_dev.7z](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0-rc1/qtcreator-linux-x64-21.0.0-rc1_dev.7z) | 4.5 MiB | `other` |
-| [qtcreator-macos-universal-21.0.0-rc1.7z](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0-rc1/qtcreator-macos-universal-21.0.0-rc1.7z) | 215.4 MiB | `native/darwin/x64` |
-| [qtcreator-macos-universal-21.0.0-rc1_dev.7z](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0-rc1/qtcreator-macos-universal-21.0.0-rc1_dev.7z) | 5.9 MiB | `native/darwin/x64` |
-| [qtcreator-windows-x64-msvc-21.0.0-rc1.7z](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0-rc1/qtcreator-windows-x64-msvc-21.0.0-rc1.7z) | 128.4 MiB | `native/win/x64` |
-| [qtcreator-windows-x64-msvc-21.0.0-rc1.msi](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0-rc1/qtcreator-windows-x64-msvc-21.0.0-rc1.msi) | 168.2 MiB | `native/win/x64` |
-| [qtcreator-windows-x64-msvc-21.0.0-rc1_dev.7z](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0-rc1/qtcreator-windows-x64-msvc-21.0.0-rc1_dev.7z) | 9.3 MiB | `native/win/x64` |
-| [qtcreatorcdbext-windows-x64-msvc-21.0.0-rc1.7z](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0-rc1/qtcreatorcdbext-windows-x64-msvc-21.0.0-rc1.7z) | 36.6 MiB | `native/win/x64` |
-| [wininterrupt-windows-x64-msvc-21.0.0-rc1.7z](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0-rc1/wininterrupt-windows-x64-msvc-21.0.0-rc1.7z) | 12.1 KiB | `native/win/x64` |
+| [changelog.md](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/changelog.md) | 65.1 KiB | `other` |
+| [qt-creator-macos-universal-21.0.0.dmg](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/qt-creator-macos-universal-21.0.0.dmg) | 301.4 MiB | `native/darwin/x64` |
+| [qtcreator-linux-x64-21.0.0.7z](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/qtcreator-linux-x64-21.0.0.7z) | 168.0 MiB | `other` |
+| [qtcreator-linux-x64-21.0.0.deb](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/qtcreator-linux-x64-21.0.0.deb) | 153.0 MiB | `other` |
+| [qtcreator-linux-x64-21.0.0_dev.7z](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/qtcreator-linux-x64-21.0.0_dev.7z) | 4.7 MiB | `other` |
+| [qtcreator-macos-universal-21.0.0.7z](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/qtcreator-macos-universal-21.0.0.7z) | 216.4 MiB | `native/darwin/x64` |
+| [qtcreator-macos-universal-21.0.0_dev.7z](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/qtcreator-macos-universal-21.0.0_dev.7z) | 6.0 MiB | `native/darwin/x64` |
+| [qtcreator-windows-x64-msvc-21.0.0.7z](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/qtcreator-windows-x64-msvc-21.0.0.7z) | 129.8 MiB | `native/win/x64` |
+| [qtcreator-windows-x64-msvc-21.0.0.msi](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/qtcreator-windows-x64-msvc-21.0.0.msi) | 169.9 MiB | `native/win/x64` |
+| [qtcreator-windows-x64-msvc-21.0.0_dev.7z](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/qtcreator-windows-x64-msvc-21.0.0_dev.7z) | 9.3 MiB | `native/win/x64` |
+| [qtcreatorcdbext-windows-x64-msvc-21.0.0.7z](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/qtcreatorcdbext-windows-x64-msvc-21.0.0.7z) | 36.6 MiB | `native/win/x64` |
+| [wininterrupt-windows-x64-msvc-21.0.0.7z](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/wininterrupt-windows-x64-msvc-21.0.0.7z) | 12.6 KiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -90,4 +90,4 @@ qt-creator 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T08:57:29Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T08:52:49Z._
