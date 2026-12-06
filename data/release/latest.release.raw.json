@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 66678,
       "digest": "sha256:5d25a172f0234a7d286fe02961ba61c22bf44ee7fa305b493415c37622583bf5",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-11-30T08:16:54Z",
       "updated_at": "2026-11-30T08:16:54Z",
       "browser_download_url": "https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/changelog.md"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 176193011,
       "digest": "sha256:7d9f44821a4f596b6de48435923bc9f2ede0d45d534b3294f9a0d2668c864230",
-      "download_count": 20,
+      "download_count": 23,
       "created_at": "2026-11-30T08:16:53Z",
       "updated_at": "2026-11-30T08:17:02Z",
       "browser_download_url": "https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/qtcreator-linux-x64-21.0.0.7z"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 160428746,
       "digest": "sha256:1d3ad2856369d38780bd5ca85ed1746545a285f1a1a694630b3caf3eaab47a0a",
-      "download_count": 24,
+      "download_count": 28,
       "created_at": "2026-11-30T08:16:53Z",
       "updated_at": "2026-11-30T08:17:04Z",
       "browser_download_url": "https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/qtcreator-linux-x64-21.0.0.deb"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 4914244,
       "digest": "sha256:88842662ad68fde1637a6df1020130f82e0334a8fa330f16b9cd572df55a6d67",
-      "download_count": 10,
+      "download_count": 12,
       "created_at": "2026-11-30T08:16:54Z",
       "updated_at": "2026-11-30T08:16:54Z",
       "browser_download_url": "https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/qtcreator-linux-x64-21.0.0_dev.7z"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 6242764,
       "digest": "sha256:03674491886eddd75181f3e235ee9acf20b54b2223eee0f80cb44f337c1fff2d",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-30T08:16:54Z",
       "updated_at": "2026-11-30T08:16:54Z",
       "browser_download_url": "https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/qtcreator-macos-universal-21.0.0_dev.7z"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 136119905,
       "digest": "sha256:775e1f1a6126d18490214d5df4c210e32c9f4a78a15cd8ea39410c6c4afe4534",
-      "download_count": 78,
+      "download_count": 92,
       "created_at": "2026-11-30T08:16:53Z",
       "updated_at": "2026-11-30T08:17:01Z",
       "browser_download_url": "https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/qtcreator-windows-x64-msvc-21.0.0.7z"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 178122850,
       "digest": "sha256:52357901b2548d9db0161f37f5a97a12d35aab9feff32675dffd8a0ed66dbfe2",
-      "download_count": 317,
+      "download_count": 353,
       "created_at": "2026-11-30T08:16:53Z",
       "updated_at": "2026-11-30T08:17:03Z",
       "browser_download_url": "https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/qtcreator-windows-x64-msvc-21.0.0.msi"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 9749830,
       "digest": "sha256:434ba9c058207ae0580bfa759f243449e94ceabf88add451de7604730a699890",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-11-30T08:16:54Z",
       "updated_at": "2026-11-30T08:16:55Z",
       "browser_download_url": "https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/qtcreator-windows-x64-msvc-21.0.0_dev.7z"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 38392973,
       "digest": "sha256:5b1b5d428be8fe580840d097457ee96defc2e475d063b85cbfec00361018c4df",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-11-30T08:16:53Z",
       "updated_at": "2026-11-30T08:16:56Z",
       "browser_download_url": "https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/qtcreatorcdbext-windows-x64-msvc-21.0.0.7z"
