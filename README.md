@@ -14,14 +14,14 @@ x install qt-creator
 
 ## Code insight
 
-Total: **3,395,101** lines of code across **11730** files in the top 5 languages.
+Total: **3,397,601** lines of code across **11732** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 1,556,357 | 115,395 | 250,164 | 5002 |
+| Cpp | 1,558,743 | 115,500 | 250,462 | 5003 |
 | TypeScript | 595,046 | 113,660 | 1,078 | 33 |
 | C | 489,140 | 112,854 | 42,069 | 345 |
-| CHeader | 297,733 | 70,057 | 87,557 | 4973 |
+| CHeader | 297,778 | 70,061 | 87,571 | 4974 |
 | Qml | 102,998 | 21,281 | 21,609 | 1377 |
 
 ## OpenSSF Scorecard
@@ -42,26 +42,44 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v21.0.0` (2026-11-30)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-11
+- **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 3,089 · **Forks**: 874 · **Open issues**: 0 · **Contributors**: 467
+- **Stars**: 3,089 · **Forks**: 874 · **Open issues**: 0 · **Contributors**: 466
 
 ## Totals (cumulative)
 
-- **Releases**: 89 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 105612
+- **Releases**: 89 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 105644
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 0 | 0 | 0 | 0 | 562 |
-| last60d | 2026-10-11 | 3 | 0 | 0 | 0 | 0 | 1071 |
-| 90d | 2026-09-11 | 4 | 0 | 0 | 0 | 0 | 1670 |
-| last180d | 2026-06-13 | 5 | 0 | 0 | 0 | 0 | 4054 |
-| 360d | 2025-12-15 | 14 | 0 | 0 | 0 | 0 | 6769 |
-| last720d | 2024-12-20 | 30 | 0 | 0 | 0 | 0 | 13545 |
+| 30d | 2026-11-11 | 1 | 0 | 0 | 0 | 0 | 585 |
+| last60d | 2026-10-12 | 3 | 0 | 0 | 0 | 0 | 1094 |
+| 90d | 2026-09-12 | 4 | 0 | 0 | 0 | 0 | 1693 |
+| last180d | 2026-06-14 | 5 | 0 | 0 | 0 | 0 | 4077 |
+| 360d | 2025-12-16 | 14 | 0 | 0 | 0 | 0 | 6792 |
+| last720d | 2024-12-21 | 30 | 0 | 0 | 0 | 0 | 13558 |
+
+## Release assets
+
+| Asset | Size | Target |
+|-------|-----:|--------|
+| [changelog.md](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/changelog.md) | 65.1 KiB | `other` |
+| [qt-creator-macos-universal-21.0.0.dmg](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/qt-creator-macos-universal-21.0.0.dmg) | 301.4 MiB | `native/darwin/x64` |
+| [qtcreator-linux-x64-21.0.0.7z](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/qtcreator-linux-x64-21.0.0.7z) | 168.0 MiB | `other` |
+| [qtcreator-linux-x64-21.0.0.deb](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/qtcreator-linux-x64-21.0.0.deb) | 153.0 MiB | `other` |
+| [qtcreator-linux-x64-21.0.0_dev.7z](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/qtcreator-linux-x64-21.0.0_dev.7z) | 4.7 MiB | `other` |
+| [qtcreator-macos-universal-21.0.0.7z](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/qtcreator-macos-universal-21.0.0.7z) | 216.4 MiB | `native/darwin/x64` |
+| [qtcreator-macos-universal-21.0.0_dev.7z](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/qtcreator-macos-universal-21.0.0_dev.7z) | 6.0 MiB | `native/darwin/x64` |
+| [qtcreator-windows-x64-msvc-21.0.0.7z](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/qtcreator-windows-x64-msvc-21.0.0.7z) | 129.8 MiB | `native/win/x64` |
+| [qtcreator-windows-x64-msvc-21.0.0.msi](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/qtcreator-windows-x64-msvc-21.0.0.msi) | 169.9 MiB | `native/win/x64` |
+| [qtcreator-windows-x64-msvc-21.0.0_dev.7z](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/qtcreator-windows-x64-msvc-21.0.0_dev.7z) | 9.3 MiB | `native/win/x64` |
+| [qtcreatorcdbext-windows-x64-msvc-21.0.0.7z](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/qtcreatorcdbext-windows-x64-msvc-21.0.0.7z) | 36.6 MiB | `native/win/x64` |
+| [wininterrupt-windows-x64-msvc-21.0.0.7z](https://github.com/qt-creator/qt-creator/releases/download/v21.0.0/wininterrupt-windows-x64-msvc-21.0.0.7z) | 12.6 KiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -72,4 +90,4 @@ Install metadata for qt-creator lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:48:51Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:36:21Z._
