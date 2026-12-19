@@ -14,14 +14,14 @@ x install qt-creator
 
 ## Code insight
 
-Total: **3,415,093** lines of code across **11818** files in the top 5 languages.
+Total: **3,416,845** lines of code across **11825** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 1,598,780 | 118,648 | 254,783 | 5047 |
+| Cpp | 1,600,364 | 118,801 | 254,942 | 5052 |
 | TypeScript | 560,529 | 153,917 | 1,034 | 33 |
 | C | 489,144 | 112,854 | 42,069 | 346 |
-| CHeader | 300,092 | 70,565 | 88,194 | 5015 |
+| CHeader | 300,153 | 70,573 | 88,217 | 5017 |
 | Qml | 102,998 | 21,281 | 21,609 | 1377 |
 
 ## OpenSSF Scorecard
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v21.0.1` (2026-12-17)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-18
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 3,087 · **Forks**: 873 · **Open issues**: 0 · **Contributors**: 467
+- **Stars**: 3,088 · **Forks**: 873 · **Open issues**: 0 · **Contributors**: 467
 
 ## Totals (cumulative)
 
-- **Releases**: 90 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 105780
+- **Releases**: 90 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 105793
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 2 | 0 | 0 | 0 | 0 | 573 |
-| last60d | 2026-10-19 | 3 | 0 | 0 | 0 | 0 | 1079 |
-| 90d | 2026-09-19 | 5 | 0 | 0 | 0 | 0 | 1649 |
-| last180d | 2026-06-21 | 6 | 0 | 0 | 0 | 0 | 4015 |
-| 360d | 2025-12-23 | 15 | 0 | 0 | 0 | 0 | 6889 |
-| last720d | 2024-12-28 | 31 | 0 | 0 | 0 | 0 | 13688 |
+| 30d | 2026-11-19 | 2 | 0 | 0 | 0 | 0 | 584 |
+| last60d | 2026-10-20 | 3 | 0 | 0 | 0 | 0 | 1090 |
+| 90d | 2026-09-20 | 5 | 0 | 0 | 0 | 0 | 1660 |
+| last180d | 2026-06-22 | 6 | 0 | 0 | 0 | 0 | 4026 |
+| 360d | 2025-12-24 | 15 | 0 | 0 | 0 | 0 | 6900 |
+| last720d | 2024-12-29 | 31 | 0 | 0 | 0 | 0 | 13701 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for qt-creator lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:47:48Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:34:47Z._
