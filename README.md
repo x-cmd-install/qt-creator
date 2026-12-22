@@ -14,14 +14,14 @@ x install qt-creator
 
 ## Code insight
 
-Total: **3,416,890** lines of code across **11825** files in the top 5 languages.
+Total: **3,421,931** lines of code across **11829** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 1,600,408 | 118,809 | 254,948 | 5052 |
+| Cpp | 1,603,651 | 118,825 | 255,077 | 5054 |
 | TypeScript | 560,529 | 153,917 | 1,034 | 33 |
 | C | 489,144 | 112,854 | 42,069 | 346 |
-| CHeader | 300,153 | 70,573 | 88,217 | 5017 |
+| CHeader | 300,166 | 70,579 | 88,233 | 5019 |
 | Qml | 102,998 | 21,281 | 21,609 | 1377 |
 
 ## OpenSSF Scorecard
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,088 · **Forks**: 873 · **Open issues**: 0 · **Contributors**: 467
+- **Stars**: 3,090 · **Forks**: 873 · **Open issues**: 0 · **Contributors**: 466
 
 ## Totals (cumulative)
 
-- **Releases**: 90 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 105797
+- **Releases**: 90 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 105809
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 2 | 0 | 0 | 0 | 0 | 355 |
-| last60d | 2026-10-22 | 3 | 0 | 0 | 0 | 0 | 985 |
-| 90d | 2026-09-22 | 5 | 0 | 0 | 0 | 0 | 1547 |
-| last180d | 2026-06-24 | 6 | 0 | 0 | 0 | 0 | 3808 |
-| 360d | 2025-12-26 | 15 | 0 | 0 | 0 | 0 | 6881 |
-| last720d | 2024-12-31 | 31 | 0 | 0 | 0 | 0 | 13702 |
+| 30d | 2026-11-22 | 2 | 0 | 0 | 0 | 0 | 360 |
+| last60d | 2026-10-23 | 3 | 0 | 0 | 0 | 0 | 990 |
+| 90d | 2026-09-23 | 5 | 0 | 0 | 0 | 0 | 1552 |
+| last180d | 2026-06-25 | 6 | 0 | 0 | 0 | 0 | 3813 |
+| 360d | 2025-12-27 | 15 | 0 | 0 | 0 | 0 | 6886 |
+| last720d | 2025-01-01 | 31 | 0 | 0 | 0 | 0 | 13707 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for qt-creator lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:04:40Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:39:40Z._
