@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 5678,
       "digest": "sha256:8403d3fdf68fa2a851e4b6673fc8cce05592abc9e68865e878667b66a31b09e4",
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2026-12-17T13:49:25Z",
       "updated_at": "2026-12-17T13:49:26Z",
       "browser_download_url": "https://github.com/qt-creator/qt-creator/releases/download/v21.0.1/changelog.md"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 162372772,
       "digest": "sha256:05283e9c35dc6e86c91b7c01e6a1f3e4a89150634b8de949ebad680430372b5b",
-      "download_count": 30,
+      "download_count": 32,
       "created_at": "2026-12-17T13:49:25Z",
       "updated_at": "2026-12-17T13:49:34Z",
       "browser_download_url": "https://github.com/qt-creator/qt-creator/releases/download/v21.0.1/qtcreator-linux-x64-21.0.1.deb"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 4915485,
       "digest": "sha256:09a5cc3e3ae509a6df4663fb33cf70d8f71c9f31da83f8b918b8a16b388a4b6f",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-12-17T13:49:25Z",
       "updated_at": "2026-12-17T13:49:26Z",
       "browser_download_url": "https://github.com/qt-creator/qt-creator/releases/download/v21.0.1/qtcreator-linux-x64-21.0.1_dev.7z"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 137169703,
       "digest": "sha256:e2033f0c438dde59ae764341d191d14aeb24a7ec7ea596ef64a898c7325d6eee",
-      "download_count": 202,
+      "download_count": 229,
       "created_at": "2026-12-17T13:49:25Z",
       "updated_at": "2026-12-17T13:49:39Z",
       "browser_download_url": "https://github.com/qt-creator/qt-creator/releases/download/v21.0.1/qtcreator-windows-x64-msvc-21.0.1.7z"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 179724296,
       "digest": "sha256:23fac52f2a5d1c5e4f4ccebca2735dc0fbe6c2a30d7bc4b79be416e67fa20987",
-      "download_count": 428,
+      "download_count": 507,
       "created_at": "2026-12-17T13:49:25Z",
       "updated_at": "2026-12-17T13:49:36Z",
       "browser_download_url": "https://github.com/qt-creator/qt-creator/releases/download/v21.0.1/qtcreator-windows-x64-msvc-21.0.1.msi"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 38390041,
       "digest": "sha256:e506ad74ca75a7c068eccc0eff40af4c34f7342b3aabb41bb37859a684d28eb4",
-      "download_count": 18,
+      "download_count": 20,
       "created_at": "2026-12-17T13:49:25Z",
       "updated_at": "2026-12-17T13:49:28Z",
       "browser_download_url": "https://github.com/qt-creator/qt-creator/releases/download/v21.0.1/qtcreatorcdbext-windows-x64-msvc-21.0.1.7z"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 12882,
       "digest": "sha256:8e456b13e98a3c669bdeaa226b63050d9fe5d776613aaaed8cbb87a14585a92f",
-      "download_count": 18,
+      "download_count": 19,
       "created_at": "2026-12-17T13:49:25Z",
       "updated_at": "2026-12-17T13:49:25Z",
       "browser_download_url": "https://github.com/qt-creator/qt-creator/releases/download/v21.0.1/wininterrupt-windows-x64-msvc-21.0.1.7z"
